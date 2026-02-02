@@ -1,65 +1,65 @@
-# Решение проблем
+# Troubleshooting
 
-## Приложение не запускается
+## App Won't Start
 
 ### "MeetingRecorder is damaged and can't be opened"
-Выполни в Terminal:
+Run in Terminal:
 ```bash
 xattr -cr /Applications/MeetingRecorder.app
 ```
-Затем попробуй открыть снова.
+Then try opening again.
 
 ### "MeetingRecorder cannot be opened because it is from an unidentified developer"
-1. Нажми правой кнопкой на приложении
-2. Выбери "Open"
-3. В диалоге нажми "Open"
+1. Right-click on the app
+2. Select "Open"
+3. Click "Open" in the dialog
 
 ---
 
-## Проблемы с записью
+## Recording Issues
 
-### Записывается только мой голос, собеседника не слышно
-Нужно дать разрешение на Screen Recording:
+### Only my voice is recorded, can't hear the other person
+You need to grant Screen Recording permission:
 1. System Settings → Privacy & Security → Screen Recording
-2. Включи MeetingRecorder
-3. **Перезапусти приложение**
+2. Enable MeetingRecorder
+3. **Restart the app**
 
-### Запись не начинается автоматически
-1. Проверь Settings → включено ли "Show recording prompt" или "Auto-start recording"
-2. Убедись, что используешь поддерживаемое приложение для звонков
+### Recording doesn't start automatically
+1. Check Settings → make sure "Show recording prompt" or "Auto-start recording" is enabled
+2. Make sure you're using a supported calling app
 
-### Плохое качество записи
-Проверь, что микрофон работает корректно в System Settings → Sound → Input.
+### Poor recording quality
+Check that your microphone is working correctly in System Settings → Sound → Input.
 
 ---
 
-## Проблемы с транскрипцией
+## Transcription Issues
 
 ### "Transcription limit reached"
-Бесплатный лимит — 5 транскрипций в месяц. Дата сброса показана в Settings → Transcription.
+The free limit is 5 transcriptions per month. The reset date is shown in Settings → Transcription.
 
-### Транскрипция пустая или некорректная
-- Убедись, что в записи есть речь
-- Проверь качество аудио
-- Попробуй транскрибировать другую запись
+### Transcription is empty or incorrect
+- Make sure the recording contains speech
+- Check the audio quality
+- Try transcribing a different recording
 
-### Транскрипция зависла
-Для длинных записей транскрипция может занять несколько минут. Если зависло больше 5 минут — проверь интернет и попробуй снова.
-
----
-
-## Другие проблемы
-
-### Приложение не появляется в menu bar
-1. Проверь, что приложение запущено (Activity Monitor → MeetingRecorder)
-2. Попробуй перезапустить приложение
-3. Проверь, не скрыта ли иконка (если много иконок в menu bar)
-
-### Как полностью удалить приложение?
-1. Удали `/Applications/MeetingRecorder.app`
-2. Удали настройки: `~/Library/Preferences/com.meetingrecorder.app.plist`
-3. Записи в `~/Documents/MeetingRecordings/` можно оставить или удалить
+### Transcription is stuck
+Long recordings may take several minutes to transcribe. If stuck for more than 5 minutes — check your internet and try again.
 
 ---
 
-Проблема не решена? [Создай issue](https://github.com/emishin/meetingrecorder-updates/issues/new?template=bug_report.md) с описанием проблемы.
+## Other Issues
+
+### App doesn't appear in menu bar
+1. Check that the app is running (Activity Monitor → MeetingRecorder)
+2. Try restarting the app
+3. Check if the icon is hidden (if you have many menu bar icons)
+
+### How do I completely uninstall the app?
+1. Delete `/Applications/MeetingRecorder.app`
+2. Delete preferences: `~/Library/Preferences/com.meetingrecorder.app.plist`
+3. Recordings in `~/Documents/MeetingRecordings/` can be kept or deleted
+
+---
+
+Problem not solved? [Create an issue](https://github.com/emishin/meetingrecorder-updates/issues/new?template=bug_report.md) with a description of the problem.

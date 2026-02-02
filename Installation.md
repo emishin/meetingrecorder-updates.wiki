@@ -1,46 +1,46 @@
-# Установка MeetingRecorder
+# Installing MeetingRecorder
 
-## Системные требования
+## System Requirements
 
-- macOS 15.0 (Sequoia) или новее
-- Микрофон (встроенный или внешний)
+- macOS 15.0 (Sequoia) or later
+- Microphone (built-in or external)
 
-## Шаг 1: Скачай приложение
+## Step 1: Download the App
 
-[Скачать последнюю версию](https://github.com/emishin/meetingrecorder-updates/releases/latest)
+[Download Latest Version](https://github.com/emishin/meetingrecorder-updates/releases/latest)
 
-## Шаг 2: Установи
+## Step 2: Install
 
-1. Открой скачанный `MeetingRecorder-X.X.dmg`
-2. Перетащи MeetingRecorder в папку Applications
-3. Извлеки диск (правый клик → Eject)
+1. Open the downloaded `MeetingRecorder-X.X.dmg`
+2. Drag MeetingRecorder to the Applications folder
+3. Eject the disk (right-click → Eject)
 
-## Шаг 3: Первый запуск
+## Step 3: First Launch
 
-1. Открой Applications и запусти MeetingRecorder
-2. macOS покажет предупреждение — это нормально:
-   - Нажми правой кнопкой на приложении → Open
-   - В диалоге нажми "Open"
+1. Open Applications and launch MeetingRecorder
+2. macOS will show a warning — this is normal:
+   - Right-click on the app → Open
+   - Click "Open" in the dialog
 
-## Шаг 4: Настрой разрешения
+## Step 4: Configure Permissions
 
-### Микрофон
-При первом запуске появится запрос — нажми "OK".
+### Microphone
+A permission request will appear on first launch — click "OK".
 
-Если запрос не появился:
+If the request doesn't appear:
 1. System Settings → Privacy & Security → Microphone
-2. Найди MeetingRecorder и включи
+2. Find MeetingRecorder and enable it
 
-### Запись экрана (для системного аудио)
+### Screen Recording (for system audio)
 1. System Settings → Privacy & Security → Screen Recording
-2. Найди MeetingRecorder и включи
-3. **Важно: перезапусти приложение после этого**
+2. Find MeetingRecorder and enable it
+3. **Important: restart the app after this**
 
-## Готово!
+## Done!
 
-Приложение появится в menu bar (верхняя панель). Нажми на иконку микрофона чтобы открыть меню.
+The app will appear in the menu bar (top panel). Click the microphone icon to open the menu.
 
-## Следующие шаги
+## Next Steps
 
-- [FAQ](FAQ) — ответы на частые вопросы
-- [Решение проблем](Troubleshooting) — если что-то не работает
+- [FAQ](FAQ) — answers to common questions
+- [Troubleshooting](Troubleshooting) — if something isn't working
